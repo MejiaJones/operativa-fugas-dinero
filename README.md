@@ -1,9 +1,9 @@
-Auditoría Operativa y Detección de Fugas de Dinero (SQL + Python)
+Auditoría Operativa y Detección de Fugas de Dinero (SQL + Python + Power BI)
 1. Problema de negocio
 
 Las operaciones comerciales y de distribución pueden perder rentabilidad de forma silenciosa cuando descuentos agresivos, precios desalineados o errores operativos generan líneas de venta con margen negativo.
 
-Este proyecto busca detectar, clasificar y cuantificar estas fugas de dinero mediante limpieza y reglas de negocio en Python, consultas analíticas en SQLite y generación automatizada de reportes en Excel.
+Este proyecto busca detectar, clasificar y cuantificar estas fugas de dinero mediante limpieza y reglas de negocio en Python, consultas analíticas en SQLite, generación automatizada de reportes en Excel y visualización interactiva en Power BI.
 
 2. Tecnologías utilizadas
 Python: procesamiento y limpieza de datos.
@@ -12,6 +12,7 @@ SQLite: almacenamiento y consultas SQL.
 SQL: GROUP BY, CASE WHEN, CTE, JOIN y Window Functions.
 Excel: generación automatizada de reportes ejecutivos.
 Git y GitHub: control de versiones y publicación del proyecto.
+Power BI: visualización interactiva y exploración de indicadores y fugas.
 3. Hallazgos clave
 Registros auditados: 9.977 líneas de venta.
 Ventas totales: $2.296.195,59.
@@ -50,6 +51,10 @@ Automatización: ejecutar el pipeline en cada corte operativo para actualizar lo
 text
 operativa-fugas-dinero/
 │
+├── dashboard/
+│   ├── auditoria_fugas.pbix
+│   └── preview.png
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
@@ -77,6 +82,10 @@ pip install -r requirements.txt
 
 Ejecutar la auditoría
 
+Visualizar el tablero en Power BI
+
+Abre el archivo `dashboard/auditoria_fugas.pbix` en Power BI Desktop para explorar los indicadores, filtros y focos de fuga de forma interactiva.
+
 Desde la raíz del proyecto:
 
 bash
@@ -93,12 +102,18 @@ KPIs_Ejecutivos: indicadores generales de rentabilidad y alertas.
 Fugas_Region_Categoria: análisis de pérdidas por región y categoría.
 Fugas_Subcategoria: ranking de subcategorías por fuga estimada.
 Detalle_Alertas: registros que requieren revisión.
+
+Adicionalmente, la carpeta `dashboard/` incluye:
+
+- `auditoria_fugas.pbix`: tablero interactivo en Power BI para explorar fugas por región, categoría, subcategoría y tramos de descuento.
+- `preview.png`: vista previa del tablero.
+
 8. Conclusión
 
 El análisis permitió identificar $156.113,34 en pérdidas acumuladas por margen negativo, equivalentes al 6,80% de las ventas totales.
 
 Los resultados muestran que las pérdidas están concentradas principalmente en determinadas regiones, categorías y subcategorías, lo que permite priorizar las acciones de control y revisión comercial.
 
-La automatización mediante Python y SQL facilita la actualización periódica de indicadores, la identificación de operaciones críticas y la generación de información útil para la toma de decisiones empresariales.
+La automatización mediante Python y SQL, junto con la visualización en Power BI, facilita la actualización periódica de indicadores, la identificación de operaciones críticas y la generación de información útil para la toma de decisiones empresariales.
 
 Objetivo: transformar datos operativos en hallazgos accionables para mejorar el control financiero y la rentabilidad del negocio.
