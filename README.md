@@ -5,6 +5,10 @@ Las operaciones comerciales y de distribución pueden perder rentabilidad de for
 
 Este proyecto busca detectar, clasificar y cuantificar estas fugas de dinero mediante limpieza y reglas de negocio en Python, consultas analíticas en SQLite, generación automatizada de reportes en Excel y visualización interactiva en Power BI.
 
+## Vista previa del tablero en Power BI
+
+![Tablero de Auditoría Operativa y Detección de Fugas de Dinero](dashboard/preview.png)
+
 2. Tecnologías utilizadas
 Python: procesamiento y limpieza de datos.
 Pandas: transformación y análisis de información.
